@@ -1,0 +1,19 @@
+[project]
+name = "playwright-demo"
+version = "0.1.0"
+description = "Learning Playwright"
+readme = "README.md"
+authors = [
+    { name = "Simo Karvonen", email = "75434172+skarvonen@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pytest-playwright>=0.10.0",
+]
+
+[project.scripts]
+playwright-demo = "playwright_demo:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
